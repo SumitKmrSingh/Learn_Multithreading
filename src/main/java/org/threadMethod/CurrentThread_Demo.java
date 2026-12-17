@@ -7,6 +7,7 @@ public class CurrentThread_Demo {
         });
         t1.setName("worker-1");
         t1.start();
+
     }
 }
 
