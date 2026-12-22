@@ -13,7 +13,7 @@ public class VisibilityProblem_Demo {
             }
             flag=true;
         });
-        Thread t2 = new Thread( () -> {
+        Thread t2 = new Thread(() -> {
             while (!flag){
 //                System.out.println("Thread 2 Running.....");
 //                 do nothing
